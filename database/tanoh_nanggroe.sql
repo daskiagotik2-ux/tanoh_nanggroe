@@ -2,9 +2,6 @@
 -- Select or create the target database in phpMyAdmin before importing this file.
 -- This file creates tables, records completed Laravel migrations, and inserts starter data.
 -- For an existing empty schema, import database/tanoh_nanggroe_data.sql instead.
-CREATE DATABASE IF NOT EXISTS `db_af9ae6c0`;
-USE `db_af9ae6c0`;
-SET NAMES utf8mb4;
 
 CREATE TABLE IF NOT EXISTS `users` (
   `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
